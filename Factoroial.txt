@@ -1,0 +1,19 @@
+FactorialRecursive <- function(n){
+if(n == 0) return(1)
+else return (n*FactorialRecursive(n-1))
+}
+
+
+num <- 5
+print(paste("factoroial of", num, "(Recursive) is:", FactorialRecursive(num)))
+
+--------------------------------------------------------------------------------
+FactorialIterative <- function(n){
+result <- 1
+for(i in 1:n)
+    {
+      result <= result*i
+    }
+}
+num <- 5
+print(paste("Factorial of", num, "(iterative) is", FactorialIterative(num)))
